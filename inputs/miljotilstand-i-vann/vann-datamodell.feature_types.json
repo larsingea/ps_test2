@@ -38,31 +38,24 @@
         "description": "Navn på vann"
       },
       {
-        "name": "matrikkelnummer",
-        "type": "Identifikasjon",
+        "name": "datafangstmetode",
+        "type": "Datafangstmetode",
         "cardinality": "0..1",
         "description": "beskrivelse av kvaliteten på stedfestingen Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.",
-        "standardType": "Identifikasjon",
-        "attributes": [
-          {
-            "name": "lokalId",
-            "type": "CharacterString",
-            "cardinality": "1",
-            "description": "lokal identifikator av et objekt Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet. For FKB-data benyttes UUID som lokalId."
-          },
-          {
-            "name": "navnerom",
-            "type": "CharacterString",
-            "cardinality": "1",
-            "description": "navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI Eksempel: http://data.geonorge.no/SentraltStedsnavnsregister/1.0 Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no"
-          },
-          {
-            "name": "versjonId",
-            "type": "CharacterString",
-            "cardinality": "0..1",
-            "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans)"
-          }
-        ]
+        "standardType": "Datafangstmetode",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Metode for datafangst. Datafangstmetoden beskriver hvordan selve vektordataene er posisjonert fra et datagrunnlag (observasjoner med landmålingsutstyr, fotogrammetrisk stereomodell, digital terrengmodell etc.) og ikke prosessen med å innhente det bakenforliggende datagrunnlaget.",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode",
+          "listedValues": []
+        }
+      },
+      {
+        "name": "oppdatertDato",
+        "type": "DateTime",
+        "cardinality": "0..1",
+        "description": "Tidspunktet datasett sist ble opppdatert"
       }
     ]
   }
