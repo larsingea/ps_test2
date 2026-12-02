@@ -56,6 +56,32 @@
         "type": "DateTime",
         "cardinality": "0..1",
         "description": "Tidspunktet datasett sist ble opppdatert"
+      },
+      {
+        "name": "nyDatatype",
+        "type": "NyDatatype",
+        "cardinality": "0..1",
+        "description": "Test av egen datatype",
+        "attributes": [
+          {
+            "name": "en",
+            "type": "CharacterString",
+            "cardinality": "0..1",
+            "description": "Den første"
+          },
+          {
+            "name": "to",
+            "type": "CharacterString",
+            "cardinality": "0..1",
+            "description": "Den andre"
+          },
+          {
+            "name": "tre",
+            "type": "CharacterString",
+            "cardinality": "0..1",
+            "description": "Den tredje"
+          }
+        ]
       }
     ]
   }
