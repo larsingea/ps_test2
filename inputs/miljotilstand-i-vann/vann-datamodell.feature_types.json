@@ -249,6 +249,41 @@
             "description": "E-postadresse hvor kontakt kan oppnås"
           }
         ]
+      },
+      {
+        "name": "kritikalitet",
+        "type": "KritikalitetOversvømmelse",
+        "cardinality": "0..1",
+        "description": "Hva er sannsylighet og konsekvens av oversvømmelse i området",
+        "typeDescription": "Sannsynlighet for og konsekvens ved oversvømmelse av område eller punkt ",
+        "attributes": [
+          {
+            "name": "sannsynlighet",
+            "type": "KpSannsynlighet",
+            "cardinality": "1",
+            "description": "Sannsynlighet for at oversvømmelse kan oppstå",
+            "valueDomain": {
+              "kind": "codelist",
+              "listedValues": [],
+              "asDictionary": "true",
+              "definition": "Angir hvor sannsynlig det er at det oppstår oversvømmelser ved det kritiske punktet ",
+              "codeList": "https://register.geonorge.no/sosi-kodelister/temadata/kritiske-punkt/sannsynlighet"
+            }
+          },
+          {
+            "name": "konsekvens",
+            "type": "KpKonsekvens",
+            "cardinality": "0..1",
+            "description": "Konsekvens av at en oversvømmelse inntreffer",
+            "valueDomain": {
+              "kind": "codelist",
+              "listedValues": [],
+              "asDictionary": "true",
+              "definition": "Angir omfanget av konsekvensene ved en eventuell oversvømmelse ",
+              "codeList": "https://register.geonorge.no/sosi-kodelister/temadata/kritiske-punkt/konsekvens"
+            }
+          }
+        ]
       }
     ]
   },
