@@ -284,6 +284,12 @@
             }
           }
         ]
+      },
+      {
+        "name": "område",
+        "type": "GM_Surface",
+        "cardinality": "1",
+        "description": "Utstrekning på objektet"
       }
     ]
   },
