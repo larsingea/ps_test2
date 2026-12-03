@@ -185,7 +185,7 @@
         "name": "nyEgenskap",
         "type": "TestAvTall",
         "cardinality": "0..1",
-        "description": "Var ikke definisjon lagt inn",
+        "description": "Denne har jeg laget helt selv",
         "attributes": [
           {
             "name": "en",
