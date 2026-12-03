@@ -344,5 +344,17 @@
       "definition": "Angir omfanget av konsekvensene ved en eventuell oversvømmelse ",
       "codeList": "https://register.geonorge.no/sosi-kodelister/temadata/kritiske-punkt/konsekvens"
     }
+  },
+  {
+    "kind": "codelist",
+    "name": "KpSannsynlighet",
+    "description": "Angir hvor sannsynlig det er at det oppstår oversvømmelser ved det kritiske punktet ",
+    "valueDomain": {
+      "kind": "codelist",
+      "listedValues": [],
+      "asDictionary": "true",
+      "definition": "Angir hvor sannsynlig det er at det oppstår oversvømmelser ved det kritiske punktet ",
+      "codeList": "https://register.geonorge.no/sosi-kodelister/temadata/kritiske-punkt/sannsynlighet"
+    }
   }
 ]
