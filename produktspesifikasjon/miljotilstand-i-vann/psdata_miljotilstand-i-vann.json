@@ -1,0 +1,270 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Miljøtilstand i vann",
+  "format": "text/html",
+  "date": {
+    "creation": "2015-01-07"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Dag Rosland",
+    "organizationName": "Miljødirektoratet",
+    "logo": "https://register.geonorge.no/data/organizations/999601391_miljodirektoratet_liten.png",
+    "electronicMailAddress": "dag.rosland@miljodir.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Miljøtilstand i vann",
+    "abstract": "Datasett fra fagsystemet Vannmiljø. Vannmiljø er verktøyet som miljømyndighetene bruker til å registrere og analysere miljøtilstanden i elver, innsjøer og kystvann. Systemet systematiserer data og gjør data om tilstand og utvikling i miljøkvaliteten i vann tilgjengelig for bruk i det offentlige. Artsfunn fra fagsystemet er tilgjengelig via GBIF.",
+    "purpose": {
+      "summary": ".."
+    },
+    "topicCategory": [
+      "Miljødata"
+    ],
+    "spatialRepresentationType": "Vektor",
+    "spatialResolution": {
+      "equivalentScale": "50000"
+    },
+    "uniqueId": "https://data.geonorge.no/sosi/forurensning/miljotilstand_vann",
+    "keyword": [
+      "vann",
+      "vannmiljø",
+      "ferskvann",
+      "kystvann",
+      "innsjø",
+      "Anlegg for miljøovervåking",
+      "Monitoring stations (Water Framework Directive)",
+      "Inspire",
+      "Norge digitalt",
+      "geodataloven",
+      "modellbaserteVegprosjekter",
+      "fellesDatakatalog",
+      "Forurensning"
+    ],
+    "restriction": {
+      "resourceConstraints": {
+        "useLimitations": "Ingen begrensninger på bruk er oppgitt."
+      },
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Norsk lisens for offentlige data (NLOD)",
+        "licenseUrl": "http://data.norge.no/nlod/no/1.0"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Dag Rosland",
+        "organizationName": "Miljødirektoratet",
+        "electronicMailAddress": "dag.rosland@miljodir.no",
+        "role": "owner"
+      },
+      {
+        "individualName": "Miljødataseksjonen",
+        "organizationName": "Miljødirektoratet",
+        "electronicMailAddress": "wms@miljodir.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "Miljødataseksjonen",
+        "organizationName": "Miljødirektoratet",
+        "electronicMailAddress": "wms@miljodir.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Kontinuerlig",
+    "extent": {
+      "geographicElement": {
+        "westBoundLongitude": "2.0",
+        "eastBoundLongitude": "33.0",
+        "southBoundLatitude": "57.0",
+        "northBoundLatitude": "72.0"
+      },
+      "geographicDescription": [
+        "Norge"
+      ],
+      "temporalElement": {
+        "timePeriod": {
+          "beginPosition": "2015-01-07",
+          "endPosition": "2015-01-07"
+        }
+      }
+    },
+    "date": {
+      "creation": "2015-01-07",
+      "publication": "2015-01-07"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Vann datamodell",
+        "level": "dataset",
+        "levelDescription": "Egen datamodell"
+      }
+    }
+  ],
+  "referenceSystemSection": {
+    "spatialReferenceSystem": [
+      {
+        "code": "EPSG:25833",
+        "name": "EUREF89 UTM sone 33, 2d"
+      },
+      {
+        "code": "EPSG:25833",
+        "name": "EUREF89 UTM sone 33, 2d"
+      }
+    ]
+  },
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "COMMISSION REGULATION (EU) No 1089/2010 of 23 November 2010 implementing Directive 2007/2/EC of the European Parliament and of the Council as regards interoperability of spatial data sets and services",
+        "descriptiveResult": "Datasettet er i henhold til nasjonal produktspesifikasjon"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Kontinuerlig",
+    "maintenanceAndUpdateStatement": "Under arbeid"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "Ingen prosesshistorie tilgjengelig"
+    }
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Webside",
+          "deliveryService": {
+            "serviceEndpoint": "http://vannmiljo.miljodirektoratet.no",
+            "serviceProperty": {
+              "type": "Webside",
+              "value": "WWW:LINK-1.0-http--link"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "Shape"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Egen nedlastningsside",
+          "deliveryService": {
+            "serviceEndpoint": "https://www.gbif.org/dataset/46293000-ddd1-4c32-a1e7-b5e793223ecd",
+            "serviceProperty": {
+              "type": "Egen nedlastningsside",
+              "value": "WWW:DOWNLOAD-1.0-http--download"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "DwC-A"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Vannmiljø WMS",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart3.miljodirektoratet.no/arcgis/services/vannmiljo/MapServer/WMSServer?service=WMS&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "Vannmiljø WMS",
+              "value": "WMS-tjeneste"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "png",
+            "version": "1.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "JSON Schema: vann-datamodell",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_test2/main/produktspesifikasjon/miljotilstand-i-vann/vann-datamodell/schema/jsonschema/INPUT/vanndatamodell/vann-datamodell.json",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "JSON Schema"
+          }
+        ]
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-08-26",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Miljødirektoratet",
+      "individualName": "Miljødataseksjonen",
+      "logo": "https://register.geonorge.no/data/organizations/999601391_miljodirektoratet_liten.png",
+      "electronicMailAddress": "wms@miljodir.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "bbaaee09-41f3-4a63-a98b-5f46083a62c1",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/bbaaee09-41f3-4a63-a98b-5f46083a62c1"
+    }
+  },
+  "chapterAutofill": {
+    "om_spesifikasjonen": 8,
+    "om_produktet": 108,
+    "formaal": 1,
+    "bruksomraade": 0,
+    "omfang": 27,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 12,
+    "datakvalitet": 37,
+    "datafangst_og_produksjon": 3,
+    "vedlikehold": 3,
+    "presentasjon": 0,
+    "leveranse": 31,
+    "metadata": 13,
+    "tilleggsinformasjon": 0,
+    "datamodell": 603
+  },
+  "specificationContact": "Miljødirektoratet, [dag.rosland@miljodir.no](mailto:dag.rosland@miljodir.no)"
+}

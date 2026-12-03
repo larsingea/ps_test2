@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Vann",
+    "description": "Område med vann",
+    "abstract": false,
+    "attributes": [
+      {
+        "name": "identifikasjon",
+        "type": "Identifikasjon",
+        "cardinality": "1",
+        "description": "unik identifikasjon av et objekt ",
+        "attributes": [
+          {
+            "name": "lokalId",
+            "type": "CharacterString",
+            "cardinality": "1",
+            "description": "lokal identifikator av et objekt "
+          },
+          {
+            "name": "navnerom",
+            "type": "CharacterString",
+            "cardinality": "1",
+            "description": "navnerom som unikt identifiserer datakilden til et objekt"
+          },
+          {
+            "name": "versjonId",
+            "type": "CharacterString",
+            "cardinality": "0..1",
+            "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans)"
+          }
+        ],
+        "standardType": "Identifikasjon"
+      },
+      {
+        "name": "navn",
+        "type": "CharacterString",
+        "cardinality": "0..1",
+        "description": "Navn på vann"
+      },
+      {
+        "name": "oppdatertDato",
+        "type": "DateTime",
+        "cardinality": "0..1",
+        "description": "Tidspunktet datasett sist ble opppdatert"
+      },
+      {
+        "name": "nyDatatype",
+        "type": "NyDatatype",
+        "cardinality": "0..1",
+        "description": "Test av egen datatype",
+        "attributes": [
+          {
+            "name": "en",
+            "type": "CharacterString",
+            "cardinality": "0..1",
+            "description": "Den første"
+          },
+          {
+            "name": "to",
+            "type": "CharacterString",
+            "cardinality": "0..1",
+            "description": "Den andre"
+          },
+          {
+            "name": "tre",
+            "type": "CharacterString",
+            "cardinality": "0..1",
+            "description": "Den tredje"
+          },
+          {
+            "name": "identifikasjon",
+            "type": "Identifikasjon",
+            "cardinality": "0..1",
+            "description": "unik identifikasjon av et objekt Merknad FKB: Unik identifikasjon av et objekt, ivaretas av den ansvarlige produsent/forvalter, og som kan benyttes av eksterne applikasjoner som referanse til objektet. Den unike identifikatoren er unik for kartobjektet og skal ikke endres i kartobjektets levetid. Dette må ikke forveksles med en tematisk identifikator (for eksempel bygningsnummer) som unikt identifiserer et objekt i virkeligheten. En bygning med samme bygningsnummer vil kunne representeres i mange kartprodukter der det finnes en unik identifikasjon i hver av dem. For FKB benyttes UUID (Universally unique identifier) som lokalId. Dette innebærer at lokalId alene alltid vil være unik. Likevel skal alltid navnerom også angis. Navnerom angir FKB-datasettet.",
+            "standardType": "Identifikasjon",
+            "attributes": [
+              {
+                "name": "lokalId",
+                "type": "CharacterString",
+                "cardinality": "1",
+                "description": "lokal identifikator av et objekt "
+              },
+              {
+                "name": "navnerom",
+                "type": "CharacterString",
+                "cardinality": "1",
+                "description": "navnerom som unikt identifiserer datakilden til et objekt"
+              },
+              {
+                "name": "versjonId",
+                "type": "CharacterString",
+                "cardinality": "0..1",
+                "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "datafangstmetode",
+        "type": "Datafangstmetode",
+        "cardinality": "0..1",
+        "description": "metode for datafangst. Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.",
+        "standardType": "Datafangstmetode",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Metode for datafangst. Datafangstmetoden beskriver hvordan selve vektordataene er posisjonert fra et datagrunnlag (observasjoner med landmålingsutstyr, fotogrammetrisk stereomodell, digital terrengmodell etc.) og ikke prosessen med å innhente det bakenforliggende datagrunnlaget.",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode",
+          "listedValues": []
+        }
+      }
+    ]
+  },
+  {
+    "name": "Tettbebyggelse",
+    "description": "Område med tett bebyggelse",
+    "abstract": false,
+    "attributes": [
+      {
+        "name": "identifikasjon",
+        "type": "Identifikasjon",
+        "cardinality": "0..1",
+        "description": "unik identifikasjon av et objekt Merknad FKB: Unik identifikasjon av et objekt, ivaretas av den ansvarlige produsent/forvalter, og som kan benyttes av eksterne applikasjoner som referanse til objektet. Den unike identifikatoren er unik for kartobjektet og skal ikke endres i kartobjektets levetid. Dette må ikke forveksles med en tematisk identifikator (for eksempel bygningsnummer) som unikt identifiserer et objekt i virkeligheten. En bygning med samme bygningsnummer vil kunne representeres i mange kartprodukter der det finnes en unik identifikasjon i hver av dem. For FKB benyttes UUID (Universally unique identifier) som lokalId. Dette innebærer at lokalId alene alltid vil være unik. Likevel skal alltid navnerom også angis. Navnerom angir FKB-datasettet.",
+        "standardType": "Identifikasjon",
+        "attributes": [
+          {
+            "name": "lokalId",
+            "type": "CharacterString",
+            "cardinality": "1",
+            "description": "lokal identifikator av et objekt "
+          },
+          {
+            "name": "navnerom",
+            "type": "CharacterString",
+            "cardinality": "1",
+            "description": "navnerom som unikt identifiserer datakilden til et objekt"
+          },
+          {
+            "name": "versjonId",
+            "type": "CharacterString",
+            "cardinality": "0..1",
+            "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans)"
+          }
+        ]
+      },
+      {
+        "name": "nyDatatype",
+        "type": "NyDatatype",
+        "cardinality": "0..1",
+        "description": "Var ikke definisjon lagt inn",
+        "attributes": [
+          {
+            "name": "en",
+            "type": "CharacterString",
+            "cardinality": "0..1",
+            "description": "Den første"
+          },
+          {
+            "name": "to",
+            "type": "CharacterString",
+            "cardinality": "0..1",
+            "description": "Den andre"
+          },
+          {
+            "name": "tre",
+            "type": "CharacterString",
+            "cardinality": "0..1",
+            "description": "Den tredje"
+          },
+          {
+            "name": "identifikasjon",
+            "type": "Identifikasjon",
+            "cardinality": "0..1",
+            "description": "unik identifikasjon av et objekt Merknad FKB: Unik identifikasjon av et objekt, ivaretas av den ansvarlige produsent/forvalter, og som kan benyttes av eksterne applikasjoner som referanse til objektet. Den unike identifikatoren er unik for kartobjektet og skal ikke endres i kartobjektets levetid. Dette må ikke forveksles med en tematisk identifikator (for eksempel bygningsnummer) som unikt identifiserer et objekt i virkeligheten. En bygning med samme bygningsnummer vil kunne representeres i mange kartprodukter der det finnes en unik identifikasjon i hver av dem. For FKB benyttes UUID (Universally unique identifier) som lokalId. Dette innebærer at lokalId alene alltid vil være unik. Likevel skal alltid navnerom også angis. Navnerom angir FKB-datasettet.",
+            "standardType": "Identifikasjon",
+            "attributes": [
+              {
+                "name": "lokalId",
+                "type": "CharacterString",
+                "cardinality": "1",
+                "description": "lokal identifikator av et objekt "
+              },
+              {
+                "name": "navnerom",
+                "type": "CharacterString",
+                "cardinality": "1",
+                "description": "navnerom som unikt identifiserer datakilden til et objekt"
+              },
+              {
+                "name": "versjonId",
+                "type": "CharacterString",
+                "cardinality": "0..1",
+                "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans)"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
