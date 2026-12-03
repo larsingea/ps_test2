@@ -271,5 +271,24 @@
       "asDictionary": "false",
       "definition": "Arbeidsdager på norsk"
     }
+  },
+  {
+    "kind": "datatype",
+    "name": "Adresse",
+    "description": "Kontaktinformasjon for personer og organisasjoner",
+    "attributes": [
+      {
+        "name": "navn",
+        "type": "CharacterString",
+        "cardinality": "0..1",
+        "description": "Navn på kontakt"
+      },
+      {
+        "name": "epostAdresse",
+        "type": "CharacterString",
+        "cardinality": "0..1",
+        "description": "E-postadresse hvor kontakt kan oppnås"
+      }
+    ]
   }
 ]
