@@ -67,34 +67,6 @@
             "type": "CharacterString",
             "cardinality": "0..1",
             "description": "Den tredje"
-          },
-          {
-            "name": "identifikasjon",
-            "type": "Identifikasjon",
-            "cardinality": "0..1",
-            "description": "unik identifikasjon av et objekt Merknad FKB: Unik identifikasjon av et objekt, ivaretas av den ansvarlige produsent/forvalter, og som kan benyttes av eksterne applikasjoner som referanse til objektet. Den unike identifikatoren er unik for kartobjektet og skal ikke endres i kartobjektets levetid. Dette må ikke forveksles med en tematisk identifikator (for eksempel bygningsnummer) som unikt identifiserer et objekt i virkeligheten. En bygning med samme bygningsnummer vil kunne representeres i mange kartprodukter der det finnes en unik identifikasjon i hver av dem. For FKB benyttes UUID (Universally unique identifier) som lokalId. Dette innebærer at lokalId alene alltid vil være unik. Likevel skal alltid navnerom også angis. Navnerom angir FKB-datasettet.",
-            "standardType": "Identifikasjon",
-            "attributes": [
-              {
-                "name": "lokalId",
-                "type": "CharacterString",
-                "cardinality": "1",
-                "description": "lokal identifikator av et objekt "
-              },
-              {
-                "name": "navnerom",
-                "type": "CharacterString",
-                "cardinality": "1",
-                "description": "navnerom som unikt identifiserer datakilden til et objekt"
-              },
-              {
-                "name": "versjonId",
-                "type": "CharacterString",
-                "cardinality": "0..1",
-                "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans)"
-              }
-            ],
-            "typeDescription": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet. Merknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer. Merknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt."
           }
         ],
         "typeDescription": "Denne har jeg laget helt av meg selv"
@@ -232,34 +204,6 @@
             "type": "CharacterString",
             "cardinality": "0..1",
             "description": "Den tredje"
-          },
-          {
-            "name": "identifikasjon",
-            "type": "Identifikasjon",
-            "cardinality": "0..1",
-            "description": "unik identifikasjon av et objekt Merknad FKB: Unik identifikasjon av et objekt, ivaretas av den ansvarlige produsent/forvalter, og som kan benyttes av eksterne applikasjoner som referanse til objektet. Den unike identifikatoren er unik for kartobjektet og skal ikke endres i kartobjektets levetid. Dette må ikke forveksles med en tematisk identifikator (for eksempel bygningsnummer) som unikt identifiserer et objekt i virkeligheten. En bygning med samme bygningsnummer vil kunne representeres i mange kartprodukter der det finnes en unik identifikasjon i hver av dem. For FKB benyttes UUID (Universally unique identifier) som lokalId. Dette innebærer at lokalId alene alltid vil være unik. Likevel skal alltid navnerom også angis. Navnerom angir FKB-datasettet.",
-            "standardType": "Identifikasjon",
-            "attributes": [
-              {
-                "name": "lokalId",
-                "type": "CharacterString",
-                "cardinality": "1",
-                "description": "lokal identifikator av et objekt "
-              },
-              {
-                "name": "navnerom",
-                "type": "CharacterString",
-                "cardinality": "1",
-                "description": "navnerom som unikt identifiserer datakilden til et objekt"
-              },
-              {
-                "name": "versjonId",
-                "type": "CharacterString",
-                "cardinality": "0..1",
-                "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans)"
-              }
-            ],
-            "typeDescription": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet. Merknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer. Merknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt."
           }
         ],
         "typeDescription": "Denne har jeg laget helt av meg selv"
@@ -288,35 +232,44 @@
         "type": "CharacterString",
         "cardinality": "0..1",
         "description": "Den tredje"
-      },
-      {
-        "name": "identifikasjon",
-        "type": "Identifikasjon",
-        "cardinality": "0..1",
-        "description": "unik identifikasjon av et objekt Merknad FKB: Unik identifikasjon av et objekt, ivaretas av den ansvarlige produsent/forvalter, og som kan benyttes av eksterne applikasjoner som referanse til objektet. Den unike identifikatoren er unik for kartobjektet og skal ikke endres i kartobjektets levetid. Dette må ikke forveksles med en tematisk identifikator (for eksempel bygningsnummer) som unikt identifiserer et objekt i virkeligheten. En bygning med samme bygningsnummer vil kunne representeres i mange kartprodukter der det finnes en unik identifikasjon i hver av dem. For FKB benyttes UUID (Universally unique identifier) som lokalId. Dette innebærer at lokalId alene alltid vil være unik. Likevel skal alltid navnerom også angis. Navnerom angir FKB-datasettet.",
-        "standardType": "Identifikasjon",
-        "attributes": [
-          {
-            "name": "lokalId",
-            "type": "CharacterString",
-            "cardinality": "1",
-            "description": "lokal identifikator av et objekt "
-          },
-          {
-            "name": "navnerom",
-            "type": "CharacterString",
-            "cardinality": "1",
-            "description": "navnerom som unikt identifiserer datakilden til et objekt"
-          },
-          {
-            "name": "versjonId",
-            "type": "CharacterString",
-            "cardinality": "0..1",
-            "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans)"
-          }
-        ],
-        "typeDescription": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet. Merknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer. Merknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt."
       }
     ]
+  },
+  {
+    "kind": "codelist",
+    "name": "Arbeidsdager",
+    "description": "Arbeidsdager på norsk",
+    "valueDomain": {
+      "kind": "codelist",
+      "listedValues": [
+        {
+          "value": "man",
+          "label": "Mandag",
+          "description": "Første dagen i uka"
+        },
+        {
+          "value": "tirs",
+          "label": "Tirsdag",
+          "description": "Andre dagen i uka"
+        },
+        {
+          "value": "ons",
+          "label": "Onsdag",
+          "description": "Tredje dagen i uka også kalt Lillelørdag"
+        },
+        {
+          "value": "tors",
+          "label": "Torsdag",
+          "description": "Fjerde dagen i uka"
+        },
+        {
+          "value": "fre",
+          "label": "Fredag",
+          "description": "Siste dagen i normalarbeidsuka"
+        }
+      ],
+      "asDictionary": "false",
+      "definition": "Arbeidsdager på norsk"
+    }
   }
 ]
