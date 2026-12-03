@@ -182,7 +182,7 @@
         "typeDescription": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet. "
       },
       {
-        "name": "nyDatatype",
+        "name": "nyEgenskap",
         "type": "TestAvTall",
         "cardinality": "0..1",
         "description": "Var ikke definisjon lagt inn",
