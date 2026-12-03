@@ -332,5 +332,17 @@
         "description": "E-postadresse hvor kontakt kan oppnås"
       }
     ]
+  },
+  {
+    "kind": "codelist",
+    "name": "KpKonsekvens",
+    "description": "Angir omfanget av konsekvensene ved en eventuell oversvømmelse ",
+    "valueDomain": {
+      "kind": "codelist",
+      "listedValues": [],
+      "asDictionary": "true",
+      "definition": "Angir omfanget av konsekvensene ved en eventuell oversvømmelse ",
+      "codeList": "https://register.geonorge.no/sosi-kodelister/temadata/kritiske-punkt/konsekvens"
+    }
   }
 ]
