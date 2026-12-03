@@ -30,7 +30,7 @@
           }
         ],
         "standardType": "Identifikasjon",
-        "typeDescription": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet. Merknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer. Merknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt."
+        "typeDescription": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet. "
       },
       {
         "name": "navn",
@@ -46,7 +46,7 @@
       },
       {
         "name": "nyDatatype",
-        "type": "EgendefinertDatatype1",
+        "type": "TestAvTall",
         "cardinality": "0..1",
         "description": "Test av egen datatype",
         "attributes": [
@@ -89,7 +89,7 @@
         "name": "kvalitet",
         "type": "Posisjonskvalitet",
         "cardinality": "0..1",
-        "description": "beskrivelse av kvaliteten på stedfestingen Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.",
+        "description": "beskrivelse av kvaliteten på stedfestingen ",
         "standardType": "Posisjonskvalitet",
         "attributes": [
           {
@@ -109,7 +109,7 @@
             "name": "nøyaktighet",
             "type": "Integer",
             "cardinality": "0..1",
-            "description": "standardavviket til posisjoneringa av objektet oppgitt i cm I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes. For objekter med punktgeometri benyttes verdi for punktstandardavvik. For objekter med kurvegeometri benyttes standardavviket for tverravviket fra kurva. For objekter med overflate- eller volumgeometri er forståelsen at standardavviket beregnes ut fra (3D) avvikene mellom sann posisjon og nærmeste punkt på overflata. Merknad: Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres."
+            "description": "standardavviket til posisjoneringa av objektet oppgitt i cm. "
           },
           {
             "name": "synbarhet",
@@ -141,10 +141,10 @@
             "name": "nøyaktighetHøyde",
             "type": "Integer",
             "cardinality": "0..1",
-            "description": "standardavviket til posisjoneringa av objektet oppgitt i cm I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavviket, men dersom man faktisk har standardavviket til posisjoneringa av objektet oppgitt i cm I de aller fleste sammenhenger benyttes en anslått eller forventet verdi for standardavvik, men dersom man har en beregnet verdi skal denne benyttes. Merknad: Verdien er ment å beskrive nøyaktigheten til objektet sammenlignet med sann verdi. Standardavvik er i utgangspunktet et mål på det tilfeldige avviket og det innebærer at vi forutsetter at det systematiske avviket i liten grad påvirker nøyaktigheten til posisjoneringa. For fotogrammetriske data settes som hovedregel verdien lik kravet til standardavvik ved datafangst. Se standarden Geodatakvalitet for nærmere definisjon av standardavvik og hvordan dette defineres, beregnes og kontrolleres."
+            "description": "standardavviket til posisjoneringa av objektet oppgitt i cm. "
           }
         ],
-        "typeDescription": "beskrivelse av kvaliteten på stedfestingen. Merknad: Posisjonskvalitet er ikke konform med kvalitetsmodellen i ISO slik den er defineret i ISO19157:2013, men er en videreføring av tildligere brukte kvalitetsegenskaper i SOSI. FKB 5.0 innfører en egen variant av datatypen Posisjonskvalitet der kodeliste målemetode er byttet ut med den mer generelle kodelista Datafangstmetode."
+        "typeDescription": "beskrivelse av kvaliteten på stedfestingen."
       }
     ]
   },
@@ -183,7 +183,7 @@
       },
       {
         "name": "nyDatatype",
-        "type": "EgendefinertDatatype1",
+        "type": "TestAvTall",
         "cardinality": "0..1",
         "description": "Var ikke definisjon lagt inn",
         "attributes": [
@@ -212,7 +212,7 @@
   },
   {
     "kind": "datatype",
-    "name": "EgendefinertDatatype1",
+    "name": "TestAvTall",
     "description": "Denne har jeg laget helt av meg selv",
     "attributes": [
       {
