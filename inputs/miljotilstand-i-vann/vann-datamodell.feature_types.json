@@ -53,7 +53,7 @@
           {
             "name": "en",
             "type": "CharacterString",
-            "cardinality": "0..1",
+            "cardinality": "1",
             "description": "Den første"
           },
           {
@@ -190,7 +190,7 @@
           {
             "name": "en",
             "type": "CharacterString",
-            "cardinality": "0..1",
+            "cardinality": "1",
             "description": "Den første"
           },
           {
@@ -301,7 +301,7 @@
       {
         "name": "en",
         "type": "CharacterString",
-        "cardinality": "0..1",
+        "cardinality": "1",
         "description": "Den første"
       },
       {
