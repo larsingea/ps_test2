@@ -1,0 +1,9 @@
+metadataId: f59af845-1491-4a03-b6e7-403f905b1bd5
+output_directory: produktspesifikasjon
+product_slug: fjernvarme_alesund_kommune
+updated: '2026-12-04'
+scopes:
+- name: Egen datamodell
+  url: inputs/fjernvarme-alesund-kommune/egen-datamodell.feature_types.json
+  generator: custom
+  description: Datamodell (Egen datamodell)
