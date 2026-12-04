@@ -27,69 +27,16 @@
             "type": "CharacterString",
             "cardinality": "1",
             "description": "navnerom som unikt identifiserer datakilden til et objekt"
-          },
-          {
-            "name": "versjonId",
-            "type": "CharacterString",
-            "cardinality": "0..1",
-            "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans)"
           }
         ],
         "standardType": "Identifikasjon",
         "typeDescription": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet. "
       },
       {
-        "name": "navn",
-        "type": "CharacterString",
-        "cardinality": "0..1",
-        "description": "Navn på vann"
-      },
-      {
         "name": "oppdatertDato",
         "type": "DateTime",
         "cardinality": "0..1",
         "description": "Tidspunktet datasett sist ble opppdatert"
-      },
-      {
-        "name": "nyDatatype",
-        "type": "TestAvTall",
-        "cardinality": "0..1",
-        "description": "Test av egen datatype",
-        "attributes": [
-          {
-            "name": "en",
-            "type": "CharacterString",
-            "cardinality": "1",
-            "description": "Den første"
-          },
-          {
-            "name": "to",
-            "type": "CharacterString",
-            "cardinality": "0..1",
-            "description": "Den andre"
-          },
-          {
-            "name": "tre",
-            "type": "CharacterString",
-            "cardinality": "0..1",
-            "description": "Den tredje"
-          }
-        ],
-        "typeDescription": "Denne har jeg laget helt av meg selv"
-      },
-      {
-        "name": "datafangstmetode",
-        "type": "Datafangstmetode",
-        "cardinality": "0..1",
-        "description": "metode for datafangst. Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.",
-        "standardType": "Datafangstmetode",
-        "valueDomain": {
-          "kind": "codelist",
-          "definition": "Metode for datafangst. Datafangstmetoden beskriver hvordan selve vektordataene er posisjonert fra et datagrunnlag (observasjoner med landmålingsutstyr, fotogrammetrisk stereomodell, digital terrengmodell etc.) og ikke prosessen med å innhente det bakenforliggende datagrunnlaget.",
-          "asDictionary": "true",
-          "codeList": "https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode",
-          "listedValues": []
-        }
       },
       {
         "name": "kvalitet",
@@ -151,6 +98,53 @@
           }
         ],
         "typeDescription": "beskrivelse av kvaliteten på stedfestingen."
+      },
+      {
+        "name": "navn",
+        "type": "CharacterString",
+        "cardinality": "0..1",
+        "description": "Navn på vann"
+      },
+      {
+        "name": "nyDatatype",
+        "type": "TestAvTall",
+        "cardinality": "0..1",
+        "description": "Test av egen datatype",
+        "attributes": [
+          {
+            "name": "en",
+            "type": "CharacterString",
+            "cardinality": "1",
+            "description": "Den første"
+          },
+          {
+            "name": "to",
+            "type": "CharacterString",
+            "cardinality": "0..1",
+            "description": "Den andre"
+          },
+          {
+            "name": "tre",
+            "type": "CharacterString",
+            "cardinality": "0..1",
+            "description": "Den tredje"
+          }
+        ],
+        "typeDescription": "Denne har jeg laget helt av meg selv"
+      },
+      {
+        "name": "datafangstmetode",
+        "type": "Datafangstmetode",
+        "cardinality": "0..1",
+        "description": "metode for datafangst. Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.",
+        "standardType": "Datafangstmetode",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Metode for datafangst. Datafangstmetoden beskriver hvordan selve vektordataene er posisjonert fra et datagrunnlag (observasjoner med landmålingsutstyr, fotogrammetrisk stereomodell, digital terrengmodell etc.) og ikke prosessen med å innhente det bakenforliggende datagrunnlaget.",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode",
+          "listedValues": []
+        }
       }
     ]
   },
@@ -177,12 +171,6 @@
             "type": "CharacterString",
             "cardinality": "1",
             "description": "navnerom som unikt identifiserer datakilden til et objekt"
-          },
-          {
-            "name": "versjonId",
-            "type": "CharacterString",
-            "cardinality": "0..1",
-            "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans)"
           }
         ],
         "typeDescription": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet. "
