@@ -5,6 +5,12 @@
     "abstract": false,
     "attributes": [
       {
+        "name": "område",
+        "type": "GM_Surface",
+        "cardinality": "1",
+        "description": "Objektets utstrekning"
+      },
+      {
         "name": "identifikasjon",
         "type": "Identifikasjon",
         "cardinality": "1",
@@ -251,6 +257,12 @@
         ]
       },
       {
+        "name": "område",
+        "type": "GM_Surface",
+        "cardinality": "1",
+        "description": "Utstrekning på objektet"
+      },
+      {
         "name": "kritikalitet",
         "type": "KritikalitetOversvømmelse",
         "cardinality": "0..1",
@@ -284,12 +296,6 @@
             }
           }
         ]
-      },
-      {
-        "name": "område",
-        "type": "GM_Surface",
-        "cardinality": "1",
-        "description": "Utstrekning på objektet"
       }
     ]
   },
