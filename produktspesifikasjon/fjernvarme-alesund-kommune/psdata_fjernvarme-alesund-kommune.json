@@ -1,0 +1,216 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Fjernvarme - Ålesund kommune",
+  "format": "text/html",
+  "date": {
+    "creation": "2023-02-16",
+    "revision": "2022-05-19"
+  },
+  "language": "nor",
+  "contact": {
+    "organizationName": "Ålesund kommune",
+    "logo": "https://register.geonorge.no/data/organizations/920415288_Ålesund_komm.svg_liten.jpg",
+    "electronicMailAddress": "postmottak@alesund.kommune.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Fjernvarme - Ålesund kommune",
+    "abstract": "Område som viser Tafjord Kraftvarme AS sitt konsesjonsområde i tråd med revidert konsesjon vedtatt 19.05.2022 - Gyldig til 01.01.2030\n\nhttps://www.nve.no/konsesjon/konsesjonssaker/konsesjonssak?id=382&type=A-7",
+    "purpose": {
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Benyttes i forbindelse med plansaksbehandling og byggesaksbehandling i Ålesund kommune"
+      }
+    },
+    "supplementalInformation": "Dataeier er Tafjord Kraftvarme AS. Ålesund kommune er tilrettelegger av data.",
+    "uniqueId": "f59af845-1491-4a03-b6e7-403f905b1bd5",
+    "keyword": [
+      "Energi"
+    ],
+    "restriction": {
+      "legalConstraints": {
+        "useConstraints": "Andre restriksjoner"
+      }
+    },
+    "contact": [
+      {
+        "organizationName": "Ålesund kommune",
+        "electronicMailAddress": "postmottak@alesund.kommune.no",
+        "role": "owner"
+      },
+      {
+        "organizationName": "Ålesund kommune",
+        "electronicMailAddress": "postmottak@alesund.kommune.no",
+        "role": "pointOfContact"
+      },
+      {
+        "organizationName": "Ålesund kommune",
+        "electronicMailAddress": "postmottak@alesund.kommune.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Etter behov",
+    "extent": {
+      "geographicElement": {
+        "westBoundLongitude": "5.887823",
+        "eastBoundLongitude": "7.120459",
+        "southBoundLatitude": "62.394357",
+        "northBoundLatitude": "63.091331"
+      },
+      "geographicDescription": [
+        "Ålesund kommune"
+      ],
+      "temporalElement": {
+        "timePeriod": {
+          "beginPosition": "2023-02-16",
+          "endPosition": "2022-05-19"
+        }
+      }
+    },
+    "date": {
+      "creation": "2023-02-16",
+      "publication": "2023-02-16",
+      "revision": "2022-05-19"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Egen datamodell",
+        "level": "dataset",
+        "levelDescription": "Datamodell (Egen datamodell)"
+      }
+    }
+  ],
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    }
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Etter behov"
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Geonorge filnedlastning",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.geonorge.no/geonorge/kommunaleDokData/f59af845-1491-4a03-b6e7-403f905b1bd5.zip",
+            "serviceProperty": {
+              "type": "Geonorge filnedlastning",
+              "value": "GEONORGE:FILEDOWNLOAD"
+            }
+          }
+        }
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GeoPackage: egen-datamodell",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_test2/main/produktspesifikasjon/fjernvarme-alesund-kommune/egen-datamodell/egen-datamodell.gpkg",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GML/XSD-skjema: egen-datamodell",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_test2/main/produktspesifikasjon/fjernvarme-alesund-kommune/egen-datamodell/schema/xsd/INPUT/egen-datamodell.xsd",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "XSD"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "JSON Schema: egen-datamodell",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_test2/main/produktspesifikasjon/fjernvarme-alesund-kommune/egen-datamodell/schema/jsonschema/INPUT/egendatamodell/egen-datamodell.json",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "JSON Schema"
+          }
+        ]
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115:Norsk versjon",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2024-01-15",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Ålesund kommune",
+      "logo": "https://register.geonorge.no/data/organizations/920415288_Ålesund_komm.svg_liten.jpg",
+      "electronicMailAddress": "postmottak@alesund.kommune.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "f59af845-1491-4a03-b6e7-403f905b1bd5",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/f59af845-1491-4a03-b6e7-403f905b1bd5"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Produktside",
+      "href": "https://www.nve.no/konsesjon/konsesjonssaker/konsesjonssak?id=382&type=A-7"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 8,
+    "om_produktet": 43,
+    "formaal": 0,
+    "bruksomraade": 10,
+    "omfang": 28,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 0,
+    "datakvalitet": 1,
+    "datafangst_og_produksjon": 0,
+    "vedlikehold": 2,
+    "presentasjon": 0,
+    "leveranse": 26,
+    "metadata": 14,
+    "tilleggsinformasjon": 13,
+    "datamodell": 817
+  },
+  "specificationContact": "Ålesund kommune, [postmottak@alesund.kommune.no](mailto:postmottak@alesund.kommune.no)"
+}
