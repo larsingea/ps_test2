@@ -98,10 +98,22 @@
       },
       {
         "name": "malemetode",
-        "type": "",
+        "type": "Malemetode",
         "cardinality": "0..1",
         "description": "Metode som ligger til grunn for registrering av bopliktområdene. Fast verdi er = \"fastsatt\" med referanse til at bopliktområdene er fastsatt ved forskrift.",
-        "valueDomain": {}
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [],
+          "asDictionary": "true",
+          "definition": "Metode som ligger til grunn for registrering av bopliktområdene. Fast verdi er = \"fastsatt\" med referanse til at bopliktområdene er fastsatt ved forskrift.",
+          "codeList": "https://dokument.geonorge.no/produktspesifikasjoner/omr%C3%A5der-med-nedsatt-konsesjon-for-erverv-av-fast-eiendom/20261211/bopliktomrader-multiflate/objektkatalog.html#kodeliste-m%C3%A5lemetode"
+        }
+      },
+      {
+        "name": "gjelderForBruktSomHelarsbolig",
+        "type": "Boolean",
+        "cardinality": "0..1",
+        "description": "Angir om nedsatt konsesjonsgrense med boplikt gjelder for bebygd eiendom som er eller har vært brukt som helårsbolig."
       }
     ]
   },
