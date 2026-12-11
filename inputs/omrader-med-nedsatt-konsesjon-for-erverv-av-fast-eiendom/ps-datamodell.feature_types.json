@@ -114,44 +114,14 @@
         "type": "Boolean",
         "cardinality": "0..1",
         "description": "Angir om nedsatt konsesjonsgrense med boplikt gjelder for bebygd eiendom som er eller har vært brukt som helårsbolig."
-      }
-    ]
-  },
-  {
-    "name": "SOSIObjekt",
-    "description": "abstrakt objekt som bærer en rekke egenskaper som er fagområde-uavhengige og kan benyttes for alle objekttyper Merknad: Spesielt i produktspesifikasjonsarbeid vil en velge egenskaper og av grensningslinjer fra denne klassen.",
-    "abstract": true,
-    "attributes": [
-      {
-        "name": "datafangstdato",
-        "type": "DateTime",
-        "cardinality": "0..1",
-        "description": "dato når objektet siste gang ble registrert/observert/målt i terrenget Merknad: I mange tilfeller er denne forskjellig fra Oppdateringsdato, da registrerte endringer kan bufres i en kortere eller lengre periode før disse legges inn i databasen. Ved førstegangsregistrering settes Datafangstdato lik førsteDatafangstdato."
       },
       {
-        "name": "identifikasjon",
-        "type": "Identifikasjon",
-        "cardinality": "0..1",
-        "description": "unik identifikasjon av et objekt Merknad: Bør bruke UUID. se http://en.wikipedia.org/wiki/UUID De som ikke benytter UUID må selv sørge for at denne er globalt unik.",
-        "attributes": [
-          {
-            "name": "lokalId",
-            "type": "CharacterString",
-            "cardinality": "1",
-            "description": "lokal identifikator av et objekt Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet. For FKB-data benyttes UUID som lokalId."
-          },
-          {
-            "name": "navnerom",
-            "type": "CharacterString",
-            "cardinality": "1",
-            "description": "navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI Eksempel: http://data.geonorge.no/SentraltStedsnavnsregister/1.0 Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no"
-          }
-        ],
-        "typeDescription": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet. Merknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer. Merknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt.",
-        "standardType": "Identifikasjon"
+        "name": "oppdateringsdato",
+        "type": "DateTime",
+        "cardinality": "1",
+        "description": "tidspunkt for siste endring på objektet Merknad FKB: Denne datoen viser datasystemets siste endring på dataobjektet. Egenskapen settes av forvaltningssystemet etter følgende regler: i. Oppdateringsdato er tidspunkt for oppdatering av databasen og settes av forvaltningsbasen (ikke av klienten). ii. Oppdateringsdato skal endres også hvis det er kopidata som blir endret eller importert i en ”kopibase”. iii. Når avgrensingslinjene til en flate endres, skal flateobjektet få ny oppdateringsdato. iv. Oppdateringsdato skal endres hvis en egenskap endres."
       }
-    ],
-    "standardType": "SOSI_Objekt"
+    ]
   },
   {
     "kind": "codelist",
