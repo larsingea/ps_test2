@@ -1,0 +1,25 @@
+metadataId: 49415185-d99f-4546-b976-18cfbf167827
+output_directory: produktspesifikasjon
+product_slug: omrader_med_nedsatt_konsesjon_for_erverv_av_fast_eiendom
+updated: '2026-12-11'
+scopes:
+- name: OGC API Features
+  url: https://inndelinger.api.kartverket.no/v1
+  generator: ogc_feature_api
+  description: OGC API-Features fra Landbruksdirektoratet
+- name: Bopliktsområder - multiflater
+  url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Landbruksdirektoratet/Bopliktsomr%C3%A5der_20260101.xml
+  generator: xmi
+  description: Datamodell (SOSI UML (XMI))
+  package: EAPK_BB046F3C_C3F4_4266_8277_D3622DC5717F
+  package_name: Bopliktsområder
+- name: Bopliktområder - enkeltflater
+  url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Landbruksdirektoratet/Bopliktsomr%C3%A5der_Innlesing_20260101.xml
+  generator: xmi
+  description: Datamodell (SOSI UML (XMI))
+  package: EAPK_9BA2BD72_23AA_4538_BC50_65E4CFE07271
+  package_name: Bopliktområder innlesing
+- name: PS_datamodell
+  url: inputs/omrader-med-nedsatt-konsesjon-for-erverv-av-fast-eiendom/ps-datamodell.feature_types.json
+  generator: custom
+  description: Datamodell for innlesing med multiflate
