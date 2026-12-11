@@ -140,5 +140,17 @@
       }
     ],
     "standardType": "SOSI_Objekt"
+  },
+  {
+    "kind": "codelist",
+    "name": "Malemetode",
+    "description": "Metode som ligger til grunn for registrering av bopliktområdene. Fast verdi er = \"fastsatt\" med referanse til at bopliktområdene er fastsatt ved forskrift.",
+    "valueDomain": {
+      "kind": "codelist",
+      "listedValues": [],
+      "asDictionary": "true",
+      "definition": "Metode som ligger til grunn for registrering av bopliktområdene. Fast verdi er = \"fastsatt\" med referanse til at bopliktområdene er fastsatt ved forskrift.",
+      "codeList": "https://dokument.geonorge.no/produktspesifikasjoner/omr%C3%A5der-med-nedsatt-konsesjon-for-erverv-av-fast-eiendom/20261211/bopliktomrader-multiflate/objektkatalog.html#kodeliste-m%C3%A5lemetode"
+    }
   }
 ]
