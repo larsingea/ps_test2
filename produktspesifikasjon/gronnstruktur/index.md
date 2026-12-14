@@ -113,6 +113,12 @@ Eksempler på bruksområder innen analyse og kunnskapsgrunnlag er:
 
 **Nivåbeskrivelse**: Datamodell (SOSI UML (XMI))
 
+### Grunnkart
+
+**Nivå**: dataset
+
+**Nivåbeskrivelse**: GFA
+
 ## Datainnhold og struktur
 
 
@@ -126,6 +132,16 @@ Eksempler på bruksområder innen analyse og kunnskapsgrunnlag er:
 
 
 ➡️ [Se full datamodell for omfang "grønstruktur_UML" (diagram per pakke og objektkatalog)](grnstruktur-uml/objektkatalog.html)
+
+### Datamodell - Grunnkart
+
+
+
+<a href="grunnkart/grunnkart_feature_catalogue.png" title="Klikk for stor visning"><img src="grunnkart/grunnkart_feature_catalogue.png" alt="Datamodell Grunnkart" style="max-width: 100%; height: auto;" /></a>
+
+
+
+➡️ [Se full datamodell for omfang "Grunnkart" (diagram per pakke og objektkatalog)](grunnkart/objektkatalog.html)
 
 ## Referansesystem
 
@@ -190,6 +206,9 @@ FKB‑Grønnstruktur er laget ved å kombinere satellittdata, høydedata og eksi
 | Atom Feed | [Lenke](http://nedlasting.geonorge.no/geonorge/ATOM-feeds/FKB_Gronnstruktur_AtomFeedGPKG.xml) | W3C:AtomFeed | GPKG | fylkesvis, kommunevis, landsfiler |
 | Atom Feed | [Lenke](http://nedlasting.geonorge.no/geonorge/ATOM-feeds/FKB_Gronnstruktur_AtomFeedSOSI.xml) | W3C:AtomFeed | SOSI | fylkesvis, kommunevis, landsfiler |
 | FKB-Grønnstruktur - WMS | [Lenke](https://wms.nibio.no/cgi-bin/gronnstruktur?REQUEST=GetCapabilities&SERVICE=WMS&VERSION=1.3.0) | WMS-tjeneste | wms |  |
+| GeoPackage: grunnkart | [Lenke](https://raw.githubusercontent.com/larsingea/ps_test2/main/produktspesifikasjon/gronnstruktur/grunnkart/grunnkart.gpkg) | Nedlasting | GPKG |  |
+| GML/XSD-skjema: grunnkart | [Lenke](https://raw.githubusercontent.com/larsingea/ps_test2/main/produktspesifikasjon/gronnstruktur/grunnkart/schema/xsd/INPUT/grunnkart.xsd) | Nedlasting | XSD |  |
+| JSON Schema: grunnkart | [Lenke](https://raw.githubusercontent.com/larsingea/ps_test2/main/produktspesifikasjon/gronnstruktur/grunnkart/schema/jsonschema/INPUT/grunnkart/grunnkart.json) | Nedlasting | JSON Schema |  |
 
 ## Metadata
 
