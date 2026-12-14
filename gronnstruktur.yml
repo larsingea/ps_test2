@@ -1,0 +1,14 @@
+dataset_title: Grønnstruktur
+dataset_abstract: Test av GPKG
+dataset_organization: NIBIO
+output_directory: produktspesifikasjon
+product_slug: gronnstruktur
+updated: '2026-12-14'
+outputs: geopackage
+scopes:
+- name: grønstruktur_UML
+  url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/FKB/FKB%20Gr%C3%B8nnstruktur.xml
+  generator: xmi
+  description: Datamodell (SOSI UML (XMI))
+  package: EAPK_D0CD6775_E10B_4b38_AFB1_3C1019AD3F95
+  package_name: FKB Grønnstruktur
