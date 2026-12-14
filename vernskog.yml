@@ -1,0 +1,10 @@
+metadataId: 7f854c3d-4c65-4581-ab94-087a76564ee2
+output_directory: produktspesifikasjon
+product_slug: vernskog
+updated: '2026-12-14'
+outputs: jsonschema,xsd,geopackage
+scopes:
+- name: Vernskog - datamodell
+  url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Landbruksdirektoratet/Vernskog_20260101.xml
+  generator: xmi
+  description: Datamodell (SOSI UML (XMI))
