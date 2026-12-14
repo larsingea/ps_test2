@@ -34,6 +34,16 @@ Norges fastland, Heldekkende innenfor kartlagt område
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Geovekst, [gisdrift@nibio.no](mailto:gisdrift@nibio.no)
 
+## Termer og definisjoner
+**Begrep** — kort forklaring
+
+### Forkortelser
+
+| Forkortelse | Betyr |
+|-------------|-------|
+| SOSI | Samordnet Opplegg for Stedfestet Informasjon |
+| GML | Geography Markup Language |
+
 ## Om produktet FKB-Grønnstruktur
 
 
