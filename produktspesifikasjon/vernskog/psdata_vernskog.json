@@ -1,0 +1,301 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Vernskog",
+  "format": "text/html",
+  "date": {
+    "creation": "2014-11-13",
+    "revision": "2014-11-13"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Baro Moslet",
+    "organizationName": "Landbruksdirektoratet",
+    "logo": "https://register.geonorge.no/data/organizations/981544315_Landbruksdirektoratet_liten.png",
+    "electronicMailAddress": "gisdrift@nibio.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Vernskog",
+    "abstract": "I henhold til Skogbruksloven § 12, anses skog som vernskog når den tjener til vern for annen skog eller gir vern mot naturskader. Det samme gjelder områder opp mot fjellet, mot nord eller ut mot havet der skogen er sårbar og kan bli ødelagt ved feil skogbehandling.\n\nDet er Statsforvalterens landbruksavdeling som har ansvar for forskrift og kartlegging av vernskoggrensene. Vernskog er samlet inn og er tilgjengelig for de områdene hvor data er sendt inn digitalt av Statsforvalterens landbruksavdelingen. Landbruksdirektoratet er nasjonal koordinator og fagmyndighet.",
+    "purpose": {
+      "summary": "Vise skog som tjener til vern for annen skog eller gir vern mot naturskader, samt sårbar skog og skog som kan bli ødelagt ved feil behandling."
+    },
+    "topicCategory": [
+      "Landbruk og havbruk"
+    ],
+    "spatialRepresentationType": "Vektor",
+    "spatialResolution": {
+      "equivalentScale": "50000"
+    },
+    "supplementalInformation": "Arealplanlegging og skogbruk. Vernskog er ikke fredet, men hogst i vernskog skal følgje retningslinjer gitt av fylkeslandbruksstyret. Retningslinjene kan inneholde regler om meldeplikt.\nURL til hjelp: https://www.landbruksdirektoratet.no/nb/skogbruk/vernskog-og-naturfare",
+    "uniqueId": "7f854c3d-4c65-4581-ab94-087a76564ee2",
+    "keyword": [
+      "Skog",
+      "Klima",
+      "Naturskade",
+      "Åpne data",
+      "Norge digitalt",
+      "fellesDatakatalog",
+      "ØkologiskGrunnkart",
+      "Landbruk",
+      "Vernskog"
+    ],
+    "restriction": {
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Norsk lisens for offentlige data (NLOD)",
+        "licenseUrl": "http://data.norge.no/nlod/no/1.0"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Baro Moslet",
+        "organizationName": "Landbruksdirektoratet",
+        "electronicMailAddress": "gisdrift@nibio.no",
+        "role": "owner"
+      },
+      {
+        "individualName": "Christina Sogge",
+        "organizationName": "Landbruksdirektoratet",
+        "electronicMailAddress": "gisdrift@nibio.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "Ingvild Nystuen",
+        "organizationName": "Norsk institutt for bioøkonomi",
+        "electronicMailAddress": "gisdrift@nibio.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Ikke planlagt",
+    "extent": {
+      "geographicElement": {
+        "westBoundLongitude": "2.0",
+        "eastBoundLongitude": "33.0",
+        "southBoundLatitude": "57.0",
+        "northBoundLatitude": "72.0"
+      }
+    },
+    "date": {
+      "creation": "2014-11-13",
+      "publication": "2014-11-13",
+      "revision": "2014-11-13"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Vernskog - datamodell",
+        "level": "dataset",
+        "levelDescription": "Datamodell (SOSI UML (XMI))"
+      }
+    }
+  ],
+  "referenceSystemSection": {
+    "spatialReferenceSystem": [
+      {
+        "code": "EPSG:4258",
+        "name": "EUREF 89 Geografisk (ETRS 89) 2d"
+      },
+      {
+        "code": "EPSG:25832",
+        "name": "EUREF89 UTM sone 32, 2d"
+      },
+      {
+        "code": "EPSG:25833",
+        "name": "EUREF89 UTM sone 33, 2d"
+      },
+      {
+        "code": "EPSG:25835",
+        "name": "EUREF89 UTM sone 35, 2d"
+      },
+      {
+        "code": "EPSG:4258",
+        "name": "EUREF 89 Geografisk (ETRS 89) 2d"
+      }
+    ]
+  },
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "70"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Ikke planlagt",
+    "maintenanceAndUpdateStatement": "Må oppdateres"
+  },
+  "portrayal": {
+    "name": "Tegneregler",
+    "linkage": "https://register.geonorge.no/register/versjoner/tegneregler/norsk-institutt-for-biookonomi/vernskog"
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "fylkesvis",
+          "deliveryMediumName": "Geonorge nedlastning",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart8.nibio.no/api/capabilities/7f854c3d-4c65-4581-ab94-087a76564ee2",
+            "serviceProperty": {
+              "type": "Geonorge nedlastning",
+              "value": "GEONORGE:DOWNLOAD"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "ESRI Shape"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Vernskog - WMS",
+          "deliveryService": {
+            "serviceEndpoint": "https://wms.nibio.no/cgi-bin/vernskog2?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities",
+            "serviceProperty": {
+              "type": "Vernskog - WMS",
+              "value": "WMS-tjeneste"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "png",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GeoPackage: vernskog-datamodell",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_test2/main/produktspesifikasjon/vernskog/vernskog-datamodell/vernskog-datamodell.gpkg",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GML/XSD-skjema: vernskog-datamodell",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_test2/main/produktspesifikasjon/vernskog/vernskog-datamodell/schema/xsd/INPUT/vernskog-datamodell.xsd",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "XSD"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "JSON Schema: vernskog-datamodell",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_test2/main/produktspesifikasjon/vernskog/vernskog-datamodell/schema/jsonschema/INPUT/vernskogdatamodell/vernskog-datamodell.json",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "JSON Schema"
+          }
+        ]
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2025-05-16",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Landbruksdirektoratet",
+      "individualName": "Christina Sogge",
+      "logo": "https://register.geonorge.no/data/organizations/981544315_Landbruksdirektoratet_liten.png",
+      "electronicMailAddress": "gisdrift@nibio.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "7f854c3d-4c65-4581-ab94-087a76564ee2",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/7f854c3d-4c65-4581-ab94-087a76564ee2"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://www.landbruksdirektoratet.no/nb/skogbruk/vernskog-og-naturfare"
+    },
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/register/versjoner/produktark/norsk-institutt-for-biookonomi/vernskog"
+    },
+    {
+      "title": "Produktside",
+      "href": "https://nibio.no/tema/jord/arealressurser/andre-kart/vernskog?"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 7,
+    "om_produktet": 134,
+    "formaal": 26,
+    "bruksomraade": 0,
+    "omfang": 30,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 32,
+    "datakvalitet": 24,
+    "datafangst_og_produksjon": 0,
+    "vedlikehold": 4,
+    "presentasjon": 2,
+    "leveranse": 40,
+    "metadata": 14,
+    "tilleggsinformasjon": 33,
+    "datamodell": 747
+  },
+  "specificationContact": "Landbruksdirektoratet, [gisdrift@nibio.no](mailto:gisdrift@nibio.no)"
+}
