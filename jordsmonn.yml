@@ -4,10 +4,6 @@ product_slug: jordsmonn
 updated: '2026-12-14'
 outputs: geopackage,xsd,jsonschema
 scopes:
-- name: Jordsmonn
-  url: https://ogcapi.nibio.no/felles/jordsmonn
-  generator: ogc_feature_api
-  description: OGC API-Features fra Norsk institutt for bioøkonomi
 - name: Jordsmonn_fra_UML
   url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Skog%20og%20landskap/Produktspesifikasjon%20Jordsmonn%20-%2020260901.xml
   generator: xmi
