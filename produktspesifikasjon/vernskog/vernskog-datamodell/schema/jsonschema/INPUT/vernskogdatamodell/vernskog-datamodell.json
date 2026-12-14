@@ -1,0 +1,207 @@
+{
+  "$comment": "JSON Schema document created by ShapeChange - https://shapechange.net/",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://skjema.geonorge.no/SOSI/produktspesifikasjon/vernskog/vernskog-datamodell/vernskogdatamodell/vernskog-datamodell.json",
+  "definitions": {
+    "Fylkesnummer": {
+      "description": "nummerering av fylker \u003cfont color\u003d\"#333333\"\u003e \u003c/font\u003e\n\u003cfont color\u003d\"#333333\"\u003e\n\u003c/font\u003e\u003cfont color\u003d\"#333333\"\u003eMerknad: Inneholder fremtidige, gyldige og utgåtte nummer. Fylket skal alltid ha 2 sifre, dvs. eventuelt med ledende null.\u003c/font\u003e",
+      "codelist": "https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/fylkesnummer",
+      "type": "string",
+      "format": "uri"
+    },
+    "Identifikasjon": {
+      "description": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet.\n\nMerknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.\n\nMerknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt.",
+      "type": "object",
+      "properties": {
+        "lokalId": {
+          "description": "lokal identifikator av et objekt\n\nMerknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.",
+          "type": "string"
+        },
+        "navnerom": {
+          "description": "navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI\n\nEksempel: http://data.geonorge.no/SentraltStedsnavnsregister/1.0\n\nMerknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no",
+          "type": "string"
+        }
+      },
+      "required": [
+        "lokalId",
+        "navnerom"
+      ]
+    },
+    "Målemetode": {
+      "description": "metode som ligger til grunn for registrering av posisjon",
+      "codelist": "https://register.geonorge.no/sosi-kodelister/landskap/vernskog/m%c3%a5lemetodevernskog",
+      "type": "string",
+      "format": "uri"
+    },
+    "Posisjonskvalitet": {
+      "description": "beskrivelse av kvaliteten på stedfestingen.\n\nMerknad: Posisjonskvalitet er ikke konform med  kvalitetsmodellen i ISO slik den er defineret i ISO19157:2013, men er en videreføring av tildligere brukte kvalitetsegenskaper i SOSI.",
+      "type": "object",
+      "properties": {
+        "målemetode": {
+          "description": "Tillatte verdier fra kodelisten målemetode. Kode 63 benyttes der høydekoter er brukt.",
+          "$ref": "#/definitions/Målemetode"
+        },
+        "nøyaktighet": {
+          "description": "Høydekurver etter N5 har en nøyaktighet på 2 meter.  N50\u003d4",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "målemetode",
+        "nøyaktighet"
+      ]
+    },
+    "TerrengdetaljKode": {
+      "description": "Kodeliste for terrengdetaljer som en grense kan følge",
+      "codelist": "https://register.geonorge.no/sosi-kodelister/landskap/vernskog/terrengdetaljkode",
+      "type": "string",
+      "format": "uri"
+    },
+    "Vernskog": {
+      "description": "Skog som tjener til vern for annen skog eller gir vern mot naturskader.",
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "vernskogtype": {
+          "description": "Beskrivelse av hvor en finner de ulike typene vernskog. Vernskog mot fjellet, kysten eller mot naturskader.",
+          "$ref": "#/definitions/Vernskogtype"
+        },
+        "vernskogsone": {
+          "description": "En inndeling innad i vernskog som i forskriften gir føringer for skogbehandlingen.",
+          "$ref": "#/definitions/Vernskogsone"
+        },
+        "fylkesnummer": {
+          "description": "nummerering av fylker",
+          "$ref": "#/definitions/Fylkesnummer"
+        },
+        "oppdateringsdato": {
+          "description": "tidspunkt for siste endring på objektet\n\nMerknad:\nOppdateringsdato kan være forskjellig fra datafangsdato ved at data som er registrert kan bufres en kortere eller lengre periode før disse legges inn i datasystemet (databasen).",
+          "type": "string",
+          "format": "date"
+        },
+        "opphav": {
+          "description": "referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde\n\nMerknad:\nKan også beskrive navn på person og årsak til oppdatering",
+          "type": "string"
+        },
+        "merknad": {
+          "description": "Kommentar til opphav som ikke dekkes av egenskapen opphav. F.eks. om det er brukt andre kartgrunnlag.",
+          "type": "string"
+        },
+        "forvaltningsmyndighet": {
+          "description": "Navn på ansvarlig forvaltningsmyndighet for vernskoggrensene.",
+          "type": "string"
+        },
+        "forskrift": {
+          "description": "Link til lovdata med forskriften for fylket.",
+          "type": "string"
+        },
+        "identifikasjon": {
+          "description": "unik identifikasjon av et objekt",
+          "$ref": "#/definitions/Identifikasjon"
+        },
+        "acgrensesAvVernskoggrense": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "@type",
+        "forskrift",
+        "forvaltningsmyndighet",
+        "fylkesnummer",
+        "identifikasjon",
+        "oppdateringsdato",
+        "opphav",
+        "vernskogtype"
+      ]
+    },
+    "Vernskoggrense": {
+      "description": "Avgrensning av Vernskogen.",
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "vernskogtype": {
+          "description": "Beskrivelse av hvor en finner de ulike typene vernskog. Vernskog mot fjellet, kysten eller mot naturskader.",
+          "$ref": "#/definitions/Vernskogtype"
+        },
+        "høyde": {
+          "description": "Vernskogrensen når den følger høydekurve",
+          "type": "integer"
+        },
+        "følgerTerrengdetalj": {
+          "description": "Opplysning om at grense følger naturlige skillelinjer i terrenget",
+          "$ref": "#/definitions/TerrengdetaljKode"
+        },
+        "fylkesnummer": {
+          "description": "nummerering av fylker",
+          "$ref": "#/definitions/Fylkesnummer"
+        },
+        "oppdateringsdato": {
+          "description": "tidspunkt for siste endring på objektet\n\nMerknad:\nOppdateringsdato kan være forskjellig fra datafangsdato ved at data som er registrert kan bufres en kortere eller lengre periode før disse legges inn i datasystemet (databasen).",
+          "type": "string",
+          "format": "date"
+        },
+        "år": {
+          "description": "Angir år for når vernskoggrensen er opprettet (ny) eller sist revidert (videreføring).",
+          "type": "integer"
+        },
+        "opphav": {
+          "description": "referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde\n\nMerknad:\nKan også beskrive navn på person og årsak til oppdatering",
+          "type": "string"
+        },
+        "merknad": {
+          "description": "Kommentar til opphav som ikke dekkes av egenskapen opphav. F.eks. om det er brukt andre kartgrunnlag.",
+          "type": "string"
+        },
+        "identifikasjon": {
+          "description": "unik identifikasjon av et objekt",
+          "$ref": "#/definitions/Identifikasjon"
+        },
+        "kvalitet": {
+          "description": "beskrivelse av kvaliteten på stedfestingen\n\nMerknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.",
+          "$ref": "#/definitions/Posisjonskvalitet"
+        },
+        "forvaltningsmyndighet": {
+          "description": "Navn på ansvarlig forvaltningsmyndighet for vernskoggrensene.",
+          "type": "string"
+        }
+      },
+      "required": [
+        "@type",
+        "forvaltningsmyndighet",
+        "fylkesnummer",
+        "følgerTerrengdetalj",
+        "identifikasjon",
+        "kvalitet",
+        "oppdateringsdato",
+        "opphav",
+        "vernskogtype",
+        "år"
+      ]
+    },
+    "Vernskogsone": {
+      "codelist": "https://register.geonorge.no/sosi-kodelister/landskap/vernskog/vernskogsone",
+      "type": "string",
+      "format": "uri"
+    },
+    "Vernskogtype": {
+      "codelist": "https://register.geonorge.no/sosi-kodelister/landskap/vernskog/vernskogtype",
+      "type": "string",
+      "format": "uri"
+    }
+  }
+}
