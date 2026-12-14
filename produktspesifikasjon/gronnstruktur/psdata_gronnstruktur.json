@@ -1,0 +1,53 @@
+{
+  "overview": "Denne produktspesifikasjonen er under arbeid. Datasettet er ennå ikke registrert i Geonorge sin kartkatalog, så beskrivelsen bygger på midlertidige opplysninger og datamodell fra SOSI modellregister, OGC API Features og/eller egen datamodell. Spesifikasjonen kobles til metadata i kartkatalogen når datasettet er registrert. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Grønnstruktur",
+  "format": "text/html",
+  "contact": {
+    "organizationName": "NIBIO",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Grønnstruktur",
+    "abstract": "Test av GPKG",
+    "contact": [
+      {
+        "organizationName": "NIBIO",
+        "role": "owner"
+      }
+    ]
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "grønstruktur_UML",
+        "level": "dataset",
+        "levelDescription": "Datamodell (SOSI UML (XMI))"
+      }
+    }
+  ],
+  "metadataLinked": false,
+  "chapterAutofill": {
+    "om_spesifikasjonen": 2,
+    "om_produktet": 5,
+    "formaal": 0,
+    "bruksomraade": 0,
+    "omfang": 28,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 0,
+    "datakvalitet": 0,
+    "datafangst_og_produksjon": 0,
+    "vedlikehold": 0,
+    "presentasjon": 0,
+    "leveranse": 0,
+    "metadata": 0,
+    "tilleggsinformasjon": 0
+  },
+  "specificationContact": "NIBIO"
+}
