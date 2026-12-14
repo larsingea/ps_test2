@@ -111,6 +111,13 @@
         "level": "dataset",
         "levelDescription": "Datamodell (SOSI UML (XMI))"
       }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Grunnkart",
+        "level": "dataset",
+        "levelDescription": "GFA"
+      }
     }
   ],
   "referenceSystemSection": {
@@ -300,6 +307,63 @@
         ],
         "deliveryScope": "Tjeneste"
       }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GeoPackage: grunnkart",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_test2/main/produktspesifikasjon/gronnstruktur/grunnkart/grunnkart.gpkg",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GML/XSD-skjema: grunnkart",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_test2/main/produktspesifikasjon/gronnstruktur/grunnkart/schema/xsd/INPUT/grunnkart.xsd",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "XSD"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "JSON Schema: grunnkart",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_test2/main/produktspesifikasjon/gronnstruktur/grunnkart/schema/jsonschema/INPUT/grunnkart/grunnkart.json",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "JSON Schema"
+          }
+        ]
+      }
     }
   ],
   "metadataSection": {
@@ -340,16 +404,17 @@
     "om_produktet": 136,
     "formaal": 94,
     "bruksomraade": 136,
-    "omfang": 28,
+    "omfang": 31,
     "datainnhold_og_struktur": 0,
     "referansesystem": 24,
     "datakvalitet": 50,
     "datafangst_og_produksjon": 117,
     "vedlikehold": 3,
     "presentasjon": 2,
-    "leveranse": 64,
+    "leveranse": 84,
     "metadata": 15,
-    "tilleggsinformasjon": 133
+    "tilleggsinformasjon": 133,
+    "datamodell": 620
   },
   "specificationContact": "Geovekst, [gisdrift@nibio.no](mailto:gisdrift@nibio.no)"
 }
