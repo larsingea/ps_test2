@@ -1,10 +1,11 @@
+metadataId: 86d6201a-4e0b-4f61-a1dc-c94164cfd160
 dataset_title: Grønnstruktur
 dataset_abstract: Test av GPKG
 dataset_organization: NIBIO
 output_directory: produktspesifikasjon
 product_slug: gronnstruktur
 updated: '2026-12-14'
-outputs: geopackage
+outputs: geopackage,jsonschema,xsd
 scopes:
 - name: grønstruktur_UML
   url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/FKB/FKB%20Gr%C3%B8nnstruktur.xml
