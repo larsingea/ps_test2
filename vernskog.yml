@@ -1,7 +1,7 @@
 metadataId: 7f854c3d-4c65-4581-ab94-087a76564ee2
 output_directory: produktspesifikasjon
 product_slug: vernskog
-updated: '2026-12-14'
+updated: '2026-12-15'
 outputs: jsonschema,xsd,geopackage
 scopes:
 - name: Vernskog - datamodell
