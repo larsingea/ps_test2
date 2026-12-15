@@ -4,7 +4,7 @@ dataset_abstract: Test av GPKG
 dataset_organization: NIBIO
 output_directory: produktspesifikasjon
 product_slug: gronnstruktur
-updated: '2026-12-14'
+updated: '2026-12-15'
 outputs: geopackage,jsonschema,xsd
 scopes:
 - name: grønstruktur_UML
