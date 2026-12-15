@@ -1,6 +1,6 @@
 ---
 title: "Vernskog"
-updated: "2026-12-14"
+updated: "2026-12-15"
 organization: "Landbruksdirektoratet"
 logo: "https://register.geonorge.no/data/organizations/981544315_Landbruksdirektoratet_liten.png"
 ---
@@ -27,7 +27,7 @@ Det er Statsforvalterens landbruksavdeling som har ansvar for forskrift og kartl
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** 14.12.2026<br>
-> **Endret dato:** 14.12.2026<br>
+> **Endret dato:** 15.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Landbruksdirektoratet, [gisdrift@nibio.no](mailto:gisdrift@nibio.no)
 

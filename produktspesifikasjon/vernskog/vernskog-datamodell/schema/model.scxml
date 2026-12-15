@@ -322,8 +322,30 @@ Merknad: Posisjonskvalitet er ikke konform med  kvalitetsmodellen i ISO slik den
        </sc:descriptors>
        <sc:properties>
         <sc:Property>
-         <sc:name>vernskogtype</sc:name>
+         <sc:name>område</sc:name>
          <sc:id>C1_1</sc:id>
+         <sc:descriptors>
+          <sc:documentation>
+           <sc:descriptorValues>
+            <sc:DescriptorValue>den geografiske avgrensingen av stemmekretsen.</sc:DescriptorValue>
+           </sc:descriptorValues>
+          </sc:documentation>
+         </sc:descriptors>
+         <sc:taggedValues>
+          <sc:TaggedValue>
+           <sc:name>SOSI_navn</sc:name>
+           <sc:values>
+            <sc:Value>FLATE</sc:Value>
+           </sc:values>
+          </sc:TaggedValue>
+         </sc:taggedValues>
+         <sc:cardinality>1</sc:cardinality>
+         <sc:sequenceNumber>1</sc:sequenceNumber>
+         <sc:typeName>GM_Surface</sc:typeName>
+        </sc:Property>
+        <sc:Property>
+         <sc:name>vernskogtype</sc:name>
+         <sc:id>C1_2</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -332,13 +354,13 @@ Merknad: Posisjonskvalitet er ikke konform med  kvalitetsmodellen i ISO slik den
           </sc:documentation>
          </sc:descriptors>
          <sc:cardinality>1</sc:cardinality>
-         <sc:sequenceNumber>1</sc:sequenceNumber>
+         <sc:sequenceNumber>2</sc:sequenceNumber>
          <sc:typeId>C5</sc:typeId>
          <sc:typeName>Vernskogtype</sc:typeName>
         </sc:Property>
         <sc:Property>
          <sc:name>vernskogsone</sc:name>
-         <sc:id>C1_2</sc:id>
+         <sc:id>C1_3</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -347,13 +369,13 @@ Merknad: Posisjonskvalitet er ikke konform med  kvalitetsmodellen i ISO slik den
           </sc:documentation>
          </sc:descriptors>
          <sc:cardinality>0..1</sc:cardinality>
-         <sc:sequenceNumber>2</sc:sequenceNumber>
+         <sc:sequenceNumber>3</sc:sequenceNumber>
          <sc:typeId>C6</sc:typeId>
          <sc:typeName>Vernskogsone</sc:typeName>
         </sc:Property>
         <sc:Property>
          <sc:name>fylkesnummer</sc:name>
-         <sc:id>C1_3</sc:id>
+         <sc:id>C1_4</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -362,13 +384,13 @@ Merknad: Posisjonskvalitet er ikke konform med  kvalitetsmodellen i ISO slik den
           </sc:documentation>
          </sc:descriptors>
          <sc:cardinality>1</sc:cardinality>
-         <sc:sequenceNumber>3</sc:sequenceNumber>
+         <sc:sequenceNumber>4</sc:sequenceNumber>
          <sc:typeId>C7</sc:typeId>
          <sc:typeName>Fylkesnummer</sc:typeName>
         </sc:Property>
         <sc:Property>
          <sc:name>oppdateringsdato</sc:name>
-         <sc:id>C1_4</sc:id>
+         <sc:id>C1_5</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -388,12 +410,12 @@ Oppdateringsdato kan være forskjellig fra datafangsdato ved at data som er regi
           </sc:TaggedValue>
          </sc:taggedValues>
          <sc:cardinality>1</sc:cardinality>
-         <sc:sequenceNumber>4</sc:sequenceNumber>
+         <sc:sequenceNumber>5</sc:sequenceNumber>
          <sc:typeName>Date</sc:typeName>
         </sc:Property>
         <sc:Property>
          <sc:name>opphav</sc:name>
-         <sc:id>C1_5</sc:id>
+         <sc:id>C1_6</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -413,12 +435,12 @@ Kan også beskrive navn på person og årsak til oppdatering</sc:DescriptorValue
           </sc:TaggedValue>
          </sc:taggedValues>
          <sc:cardinality>1</sc:cardinality>
-         <sc:sequenceNumber>5</sc:sequenceNumber>
+         <sc:sequenceNumber>6</sc:sequenceNumber>
          <sc:typeName>CharacterString</sc:typeName>
         </sc:Property>
         <sc:Property>
          <sc:name>merknad</sc:name>
-         <sc:id>C1_6</sc:id>
+         <sc:id>C1_7</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -427,12 +449,12 @@ Kan også beskrive navn på person og årsak til oppdatering</sc:DescriptorValue
           </sc:documentation>
          </sc:descriptors>
          <sc:cardinality>0..1</sc:cardinality>
-         <sc:sequenceNumber>6</sc:sequenceNumber>
+         <sc:sequenceNumber>7</sc:sequenceNumber>
          <sc:typeName>CharacterString</sc:typeName>
         </sc:Property>
         <sc:Property>
          <sc:name>forvaltningsmyndighet</sc:name>
-         <sc:id>C1_7</sc:id>
+         <sc:id>C1_8</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -441,12 +463,12 @@ Kan også beskrive navn på person og årsak til oppdatering</sc:DescriptorValue
           </sc:documentation>
          </sc:descriptors>
          <sc:cardinality>1</sc:cardinality>
-         <sc:sequenceNumber>7</sc:sequenceNumber>
+         <sc:sequenceNumber>8</sc:sequenceNumber>
          <sc:typeName>CharacterString</sc:typeName>
         </sc:Property>
         <sc:Property>
          <sc:name>forskrift</sc:name>
-         <sc:id>C1_8</sc:id>
+         <sc:id>C1_9</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -455,12 +477,12 @@ Kan også beskrive navn på person og årsak til oppdatering</sc:DescriptorValue
           </sc:documentation>
          </sc:descriptors>
          <sc:cardinality>1</sc:cardinality>
-         <sc:sequenceNumber>8</sc:sequenceNumber>
+         <sc:sequenceNumber>9</sc:sequenceNumber>
          <sc:typeName>CharacterString</sc:typeName>
         </sc:Property>
         <sc:Property>
          <sc:name>identifikasjon</sc:name>
-         <sc:id>C1_9</sc:id>
+         <sc:id>C1_10</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -477,7 +499,7 @@ Kan også beskrive navn på person og årsak til oppdatering</sc:DescriptorValue
           </sc:TaggedValue>
          </sc:taggedValues>
          <sc:cardinality>1</sc:cardinality>
-         <sc:sequenceNumber>9</sc:sequenceNumber>
+         <sc:sequenceNumber>10</sc:sequenceNumber>
          <sc:typeId>C3</sc:typeId>
          <sc:typeName>Identifikasjon</sc:typeName>
         </sc:Property>
@@ -486,7 +508,7 @@ Kan også beskrive navn på person og årsak til oppdatering</sc:DescriptorValue
          <sc:id>Sas1</sc:id>
          <sc:cardinality>0..*</sc:cardinality>
          <sc:isNavigable>true</sc:isNavigable>
-         <sc:sequenceNumber>10</sc:sequenceNumber>
+         <sc:sequenceNumber>11</sc:sequenceNumber>
          <sc:typeId>C2</sc:typeId>
          <sc:typeName>Vernskoggrense</sc:typeName>
          <sc:isAttribute>false</sc:isAttribute>
@@ -509,8 +531,30 @@ Kan også beskrive navn på person og årsak til oppdatering</sc:DescriptorValue
        </sc:descriptors>
        <sc:properties>
         <sc:Property>
-         <sc:name>vernskogtype</sc:name>
+         <sc:name>grense</sc:name>
          <sc:id>C2_1</sc:id>
+         <sc:descriptors>
+          <sc:documentation>
+           <sc:descriptorValues>
+            <sc:DescriptorValue>Geometri for avgrensingslinjer</sc:DescriptorValue>
+           </sc:descriptorValues>
+          </sc:documentation>
+         </sc:descriptors>
+         <sc:taggedValues>
+          <sc:TaggedValue>
+           <sc:name>SOSI_navn</sc:name>
+           <sc:values>
+            <sc:Value>GRENSE</sc:Value>
+           </sc:values>
+          </sc:TaggedValue>
+         </sc:taggedValues>
+         <sc:cardinality>1</sc:cardinality>
+         <sc:sequenceNumber>1</sc:sequenceNumber>
+         <sc:typeName>GM_Curve</sc:typeName>
+        </sc:Property>
+        <sc:Property>
+         <sc:name>vernskogtype</sc:name>
+         <sc:id>C2_2</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -519,13 +563,13 @@ Kan også beskrive navn på person og årsak til oppdatering</sc:DescriptorValue
           </sc:documentation>
          </sc:descriptors>
          <sc:cardinality>1</sc:cardinality>
-         <sc:sequenceNumber>1</sc:sequenceNumber>
+         <sc:sequenceNumber>2</sc:sequenceNumber>
          <sc:typeId>C5</sc:typeId>
          <sc:typeName>Vernskogtype</sc:typeName>
         </sc:Property>
         <sc:Property>
          <sc:name>høyde</sc:name>
-         <sc:id>C2_2</sc:id>
+         <sc:id>C2_3</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -534,12 +578,12 @@ Kan også beskrive navn på person og årsak til oppdatering</sc:DescriptorValue
           </sc:documentation>
          </sc:descriptors>
          <sc:cardinality>0..1</sc:cardinality>
-         <sc:sequenceNumber>2</sc:sequenceNumber>
+         <sc:sequenceNumber>3</sc:sequenceNumber>
          <sc:typeName>Integer</sc:typeName>
         </sc:Property>
         <sc:Property>
          <sc:name>følgerTerrengdetalj</sc:name>
-         <sc:id>C2_3</sc:id>
+         <sc:id>C2_4</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -548,13 +592,13 @@ Kan også beskrive navn på person og årsak til oppdatering</sc:DescriptorValue
           </sc:documentation>
          </sc:descriptors>
          <sc:cardinality>1</sc:cardinality>
-         <sc:sequenceNumber>3</sc:sequenceNumber>
+         <sc:sequenceNumber>4</sc:sequenceNumber>
          <sc:typeId>C8</sc:typeId>
          <sc:typeName>TerrengdetaljKode</sc:typeName>
         </sc:Property>
         <sc:Property>
          <sc:name>fylkesnummer</sc:name>
-         <sc:id>C2_4</sc:id>
+         <sc:id>C2_5</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -563,13 +607,13 @@ Kan også beskrive navn på person og årsak til oppdatering</sc:DescriptorValue
           </sc:documentation>
          </sc:descriptors>
          <sc:cardinality>1</sc:cardinality>
-         <sc:sequenceNumber>4</sc:sequenceNumber>
+         <sc:sequenceNumber>5</sc:sequenceNumber>
          <sc:typeId>C7</sc:typeId>
          <sc:typeName>Fylkesnummer</sc:typeName>
         </sc:Property>
         <sc:Property>
          <sc:name>oppdateringsdato</sc:name>
-         <sc:id>C2_5</sc:id>
+         <sc:id>C2_6</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -589,12 +633,12 @@ Oppdateringsdato kan være forskjellig fra datafangsdato ved at data som er regi
           </sc:TaggedValue>
          </sc:taggedValues>
          <sc:cardinality>1</sc:cardinality>
-         <sc:sequenceNumber>5</sc:sequenceNumber>
+         <sc:sequenceNumber>6</sc:sequenceNumber>
          <sc:typeName>Date</sc:typeName>
         </sc:Property>
         <sc:Property>
          <sc:name>år</sc:name>
-         <sc:id>C2_6</sc:id>
+         <sc:id>C2_7</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -603,12 +647,12 @@ Oppdateringsdato kan være forskjellig fra datafangsdato ved at data som er regi
           </sc:documentation>
          </sc:descriptors>
          <sc:cardinality>1</sc:cardinality>
-         <sc:sequenceNumber>6</sc:sequenceNumber>
+         <sc:sequenceNumber>7</sc:sequenceNumber>
          <sc:typeName>Integer</sc:typeName>
         </sc:Property>
         <sc:Property>
          <sc:name>opphav</sc:name>
-         <sc:id>C2_7</sc:id>
+         <sc:id>C2_8</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -628,12 +672,12 @@ Kan også beskrive navn på person og årsak til oppdatering</sc:DescriptorValue
           </sc:TaggedValue>
          </sc:taggedValues>
          <sc:cardinality>1</sc:cardinality>
-         <sc:sequenceNumber>7</sc:sequenceNumber>
+         <sc:sequenceNumber>8</sc:sequenceNumber>
          <sc:typeName>CharacterString</sc:typeName>
         </sc:Property>
         <sc:Property>
          <sc:name>merknad</sc:name>
-         <sc:id>C2_8</sc:id>
+         <sc:id>C2_9</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -642,12 +686,12 @@ Kan også beskrive navn på person og årsak til oppdatering</sc:DescriptorValue
           </sc:documentation>
          </sc:descriptors>
          <sc:cardinality>0..1</sc:cardinality>
-         <sc:sequenceNumber>8</sc:sequenceNumber>
+         <sc:sequenceNumber>9</sc:sequenceNumber>
          <sc:typeName>CharacterString</sc:typeName>
         </sc:Property>
         <sc:Property>
          <sc:name>identifikasjon</sc:name>
-         <sc:id>C2_9</sc:id>
+         <sc:id>C2_10</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -664,13 +708,13 @@ Kan også beskrive navn på person og årsak til oppdatering</sc:DescriptorValue
           </sc:TaggedValue>
          </sc:taggedValues>
          <sc:cardinality>1</sc:cardinality>
-         <sc:sequenceNumber>9</sc:sequenceNumber>
+         <sc:sequenceNumber>10</sc:sequenceNumber>
          <sc:typeId>C3</sc:typeId>
          <sc:typeName>Identifikasjon</sc:typeName>
         </sc:Property>
         <sc:Property>
          <sc:name>kvalitet</sc:name>
-         <sc:id>C2_10</sc:id>
+         <sc:id>C2_11</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -689,13 +733,13 @@ Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</sc:Des
           </sc:TaggedValue>
          </sc:taggedValues>
          <sc:cardinality>1</sc:cardinality>
-         <sc:sequenceNumber>10</sc:sequenceNumber>
+         <sc:sequenceNumber>11</sc:sequenceNumber>
          <sc:typeId>C4</sc:typeId>
          <sc:typeName>Posisjonskvalitet</sc:typeName>
         </sc:Property>
         <sc:Property>
          <sc:name>forvaltningsmyndighet</sc:name>
-         <sc:id>C2_11</sc:id>
+         <sc:id>C2_12</sc:id>
          <sc:descriptors>
           <sc:documentation>
            <sc:descriptorValues>
@@ -704,7 +748,7 @@ Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.</sc:Des
           </sc:documentation>
          </sc:descriptors>
          <sc:cardinality>1</sc:cardinality>
-         <sc:sequenceNumber>11</sc:sequenceNumber>
+         <sc:sequenceNumber>12</sc:sequenceNumber>
          <sc:typeName>CharacterString</sc:typeName>
         </sc:Property>
        </sc:properties>

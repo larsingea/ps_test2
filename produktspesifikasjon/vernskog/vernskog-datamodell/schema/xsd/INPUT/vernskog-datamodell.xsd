@@ -84,6 +84,14 @@ Merknad: Posisjonskvalitet er ikke konform med  kvalitetsmodellen i ISO slik den
     <complexContent>
       <extension base="gml:AbstractFeatureType">
         <sequence>
+          <element name="område" type="gml:SurfacePropertyType">
+            <annotation>
+              <documentation>den geografiske avgrensingen av stemmekretsen.</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">FLATE</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
           <element name="vernskogtype" type="gml:CodeType">
             <annotation>
               <documentation>Beskrivelse av hvor en finner de ulike typene vernskog. Vernskog mot fjellet, kysten eller mot naturskader.</documentation>
@@ -174,6 +182,14 @@ Kan også beskrive navn på person og årsak til oppdatering</documentation>
     <complexContent>
       <extension base="gml:AbstractFeatureType">
         <sequence>
+          <element name="grense" type="gml:CurvePropertyType">
+            <annotation>
+              <documentation>Geometri for avgrensingslinjer</documentation>
+              <appinfo>
+                <sc:taggedValue tag="SOSI_navn">GRENSE</sc:taggedValue>
+              </appinfo>
+            </annotation>
+          </element>
           <element name="vernskogtype" type="gml:CodeType">
             <annotation>
               <documentation>Beskrivelse av hvor en finner de ulike typene vernskog. Vernskog mot fjellet, kysten eller mot naturskader.</documentation>
