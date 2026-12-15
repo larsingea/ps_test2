@@ -61,6 +61,9 @@
       "description": "Skog som tjener til vern for annen skog eller gir vern mot naturskader.",
       "type": "object",
       "properties": {
+        "geometry": {
+          "$ref": "https://geojson.org/schema/Polygon.json"
+        },
         "@type": {
           "type": "string"
         },
@@ -128,6 +131,9 @@
       "description": "Avgrensning av Vernskogen.",
       "type": "object",
       "properties": {
+        "geometry": {
+          "$ref": "https://geojson.org/schema/LineString.json"
+        },
         "@type": {
           "type": "string"
         },

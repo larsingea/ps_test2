@@ -4,6 +4,15 @@
     "description": "Skog som tjener til vern for annen skog eller gir vern mot naturskader.",
     "attributes": [
       {
+        "name": "område",
+        "type": "GM_Surface",
+        "description": "den geografiske avgrensingen av stemmekretsen.",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "FLATE"
+        }
+      },
+      {
         "name": "vernskogtype",
         "type": "Vernskogtype",
         "description": "Beskrivelse av hvor en finner de ulike typene vernskog. Vernskog mot fjellet, kysten eller mot naturskader.",
@@ -121,6 +130,15 @@
     "name": "Vernskoggrense",
     "description": "Avgrensning av Vernskogen.",
     "attributes": [
+      {
+        "name": "grense",
+        "type": "GM_Curve",
+        "description": "Geometri for avgrensingslinjer",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "GRENSE"
+        }
+      },
       {
         "name": "vernskogtype",
         "type": "Vernskogtype",
