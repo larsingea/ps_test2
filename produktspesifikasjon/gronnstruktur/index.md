@@ -1,6 +1,6 @@
 ---
 title: "FKB-Grønnstruktur"
-updated: "2026-12-14"
+updated: "2026-12-15"
 organization: "Geovekst"
 logo: "https://register.geonorge.no/data/organizations/_geovekst_liten.png"
 ---
@@ -30,7 +30,7 @@ Norges fastland, Heldekkende innenfor kartlagt område
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** 14.12.2026<br>
-> **Endret dato:** 14.12.2026<br>
+> **Endret dato:** 15.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Geovekst, [gisdrift@nibio.no](mailto:gisdrift@nibio.no)
 
@@ -44,7 +44,7 @@ Norges fastland, Heldekkende innenfor kartlagt område
 | SOSI | Samordnet Opplegg for Stedfestet Informasjon |
 | GML | Geography Markup Language |
 
-## Om produktet FKB-Grønnstruktur
+## Om produktet
 
 
 > **Romlig representasjonstype:** Vektor<br>
@@ -216,7 +216,7 @@ FKB‑Grønnstruktur er laget ved å kombinere satellittdata, høydedata og eksi
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 14.12.2026
+**Metadatadato**: 15.12.2026
 
 **språk**: nor
 
